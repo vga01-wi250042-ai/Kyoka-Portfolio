@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="山梨杏佳のポートフォリオ" />
+    <title>KYOKA | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="frame-shell">
+      <main class="design-frame" id="design-frame">
+        <img class="body-bg body-bg--blur" src="images/Body-bg.png" alt="" />
+        <img class="body-bg body-bg--main" src="images/Body-bg.png" alt="" />
+
+        <div class="top-clip" aria-hidden="true">
+          <img class="top-background" src="images/Top-bg.png" alt="" />
+        </div>
+        <img class="top-smoke" src="images/Top-bottomSmoke.png" alt="" />
+        <div class="top-logo" aria-label="KYOKA">
+          <img class="top-logo__shadow" src="images/KYOKAshadow.png" alt="" />
+          <img class="top-logo__word" src="images/KYOKA.png" alt="KYOKA" />
+        </div>
+
+        <section class="about panel" aria-labelledby="about-title">
+          <img class="panel-bg" src="images/About-bg.png" alt="" />
+          <div class="panel-border" aria-hidden="true"></div>
+          <img class="heading-line heading-line--left" src="images/fontLeft-dc.png" alt="" />
+          <img class="heading-line heading-line--right" src="images/fontRight-dc.png" alt="" />
+          <h1 class="section-heading about__heading" id="about-title">ABOUT ME</h1>
+          <p class="about__name">Yamanashi <span>Kyoka</span></p>
+          <p class="about__role">Web / UI Designer</p>
+          <div class="about__movie">
+            <img src="images/converted_light.gif" alt="プロフィール動画" />
+          </div>
+          <a class="profile-button" data-link="profileMovie" aria-label="Profile Movie">
+            <span>Profile Movie</span><b aria-hidden="true">▶</b>
+          </a>
+        </section>
+
+        <div class="about-shadow-cover" aria-hidden="true"></div>
+
+        <section class="skills panel" aria-labelledby="skills-title">
+          <img class="panel-bg" src="images/Skill-bg.png" alt="" />
+          <div class="panel-border" aria-hidden="true"></div>
+          <img class="heading-line heading-line--left" src="images/fontLeft-dc.png" alt="" />
+          <img class="heading-line heading-line--right" src="images/fontRight-dc.png" alt="" />
+          <h2 class="section-heading skills__heading" id="skills-title">SKILL</h2>
+          <div class="skill-grid" aria-label="スキル">
+            <button class="skill" type="button" data-skill="Photoshop" aria-label="Photoshop" aria-expanded="false"><img src="images/Ps.png" alt="" /></button>
+            <button class="skill" type="button" data-skill="Illustrator" aria-label="Illustrator" aria-expanded="false"><img src="images/Ai.png" alt="" /></button>
+            <button class="skill" type="button" data-skill="Figma" aria-label="Figma" aria-expanded="false"><img src="images/Figma.png" alt="" /></button>
+            <button class="skill" type="button" data-skill="Premiere Pro" aria-label="Premiere Pro" aria-expanded="false"><img src="images/Pr.png" alt="" /></button>
+            <button class="skill" type="button" data-skill="After Effects" aria-label="After Effects" aria-expanded="false"><img src="images/Ae.png" alt="" /></button>
+            <button class="skill" type="button" data-skill="Visual Studio Code" aria-label="Visual Studio Code" aria-expanded="false"><img src="images/VScord.png" alt="" /></button>
+          </div>
+          <section class="skill-detail" aria-live="polite" aria-labelledby="skill-detail-title" hidden>
+            <button class="skill-detail__close" type="button" aria-label="説明を閉じる">×</button>
+            <img class="skill-detail__icon" src="" alt="" />
+            <div class="skill-detail__body">
+              <p class="skill-detail__eyebrow">SKILL PROFILE</p>
+              <h3 id="skill-detail-title"></h3>
+              <p class="skill-detail__description"></p>
+              <div class="skill-detail__level"><span>LEVEL</span><span class="skill-detail__value"></span><span class="skill-detail__stars" aria-label="5段階評価"></span></div>
+            </div>
+          </section>
+        </section>
+
+        <section class="works panel" aria-labelledby="works-title">
+          <img class="panel-bg" src="images/Works-bg.png" alt="" />
+          <div class="panel-border" aria-hidden="true"></div>
+          <h2 class="section-heading works__heading" id="works-title">WORKS</h2>
+          <img class="works__line works__line--left" src="images/fontLeft-dc.png" alt="" />
+          <img class="works__line works__line--right" src="images/fontRight-dc.png" alt="" />
+
+          <h3 class="collection-title web-title">Web site Collection</h3>
+          <img class="collection-ornament web-ornament" src="images/WorksFont-dc.png" alt="" />
+
+          <div class="work-card work-card--portfolio">
+            <a class="work-link" data-link="portfolio">
+            <img class="work-card__thumb" src="images/Portfolio.png" alt="" />
+            <span class="work-card__title">Portfolio</span>
+            <span class="work-card__description">ポートフォリオサイト</span>
+            </a>
+            <details class="work-details">
+              <summary><span class="when-closed">作品について ＋</span><span class="when-open">閉じる −</span></summary>
+              <p>ストレンジャーシングスという私が好きな海外ドラマの世界観を参考に、自分をひと目で伝えるサイトをデザインしました。お気に入りはトップのロゴ。コーディングはChatGPTと相談しながら進めました。</p>
+            </details>
+          </div>
+          <div class="work-card work-card--cafe">
+            <a class="work-link" data-link="cafe">
+            <span class="cafe-thumb-frame"><img src="images/Cafe.png" alt="" /></span>
+            <span class="work-card__title">Cafe</span>
+            <span class="work-card__description">架空カフェサイト</span>
+            </a>
+            <details class="work-details">
+              <summary><span class="when-closed">作品について ＋</span><span class="when-open">閉じる −</span></summary>
+              <p>架空のカフェ「Chérie.」のサイトです。いちごのスイーツの写真に、板チョコを思わせるメニューの装飾を合わせています。</p>
+            </details>
+          </div>
+          <div class="work-card work-card--parfait">
+            <a class="work-link" data-link="parfait">
+            <span class="parfait-preview">
+              <img src="images/parfait-site.png" alt="24:15 パフェ専門キッチンカーサイトのパフェ紹介ページ" />
+            </span>
+            <span class="work-card__title">Parfait</span>
+            <span class="work-card__description">架空パフェ専門キッチンカーサイト</span>
+            </a>
+            <details class="work-details">
+              <summary><span class="when-closed">作品について ＋</span><span class="when-open">閉じる −</span></summary>
+              <p>パフェ専門のキッチンカーをテーマにした架空のサイトです。サムネイルには、紫の雲間に浮かぶ月を使っています。</p>
+            </details>
+          </div>
+          <div class="coming-soon coming-soon--web">Coming Soon</div>
+
+          <h3 class="collection-title movie-title">Movie Collection</h3>
+          <img class="collection-ornament movie-ornament" src="images/WorksFont-dc.png" alt="" />
+          <div class="work-card work-card--movie">
+            <a class="work-link" data-link="profileMovie">
+            <img class="work-card__thumb" src="images/Profile-Movie.png" alt="" />
+            <span class="work-card__title">Profile Movie</span>
+            <span class="work-card__description">山梨杏佳の自己紹介動画</span>
+            </a>
+            <details class="work-details">
+              <summary>
+                <span class="when-closed">
+                  作品について ＋
+                </span>
+                <span class="when-open">
+                  閉じる −
+                </span>
+              </summary>
+              <p>私の自己紹介動画です。<br>YouTubeで本編を見られます。</p>
+            </details>
+          </div>
+          <div class="coming-soon coming-soon--movie-one">Coming Soon</div>
+          <div class="coming-soon coming-soon--movie-two">Coming Soon</div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

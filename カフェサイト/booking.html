@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+ <head>
+    <meta charset="UTF-8">
+    <title>Chérie.-Booking-</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <header>
+      <img class="header-img" src="site.imege/header.png" alt="ヘッダー">
+      <a href="index.html"><img class="header-logoBack" src="site.imege/top_logoBack.png" alt="Chérie.(シェリー)"><img class="logo" src="site.imege/Chérie..png" alt="Chérie.(シェリー)"></a>
+      <a href="menu.html"><img class="Menu" src="site.imege/Menu_button.png" alt="メニュー"></a>
+      <a href="Booking.html"><img class="Booking" src="site.imege/Booking_button.png" alt="予約"></a>
+    </header>
+
+    <main>
+      <section class="Booking-top">
+        <img class="top-choco" src="site.imege/tareru_pink.png">
+      </section>
+      <section class="Booking-sc">
+        <img class="Booking-bg" src="site.imege/center_lace.png">
+        <img class="Booking-ft" src="site.imege/Booking.png">
+        <img class="Booking-ny" src="site.imege/Booking_naiyou.png">
+        <a href="https://www.instagram.com/sanko_med_tokyo/">
+          <img class="Instgram_button" src="site.imege/Instgram_button.png">
+        </a>
+        <img class="Booking-dc1" src="site.imege/cherry.png">
+        <img class="Booking-dc2" src="site.imege/choco.png">
+      </section>
+
+      <section class="Access">
+        <img class="Access-bg" src="site.imege/Access_bg.png">
+        <img class="Access-ft" src="site.imege/Access.png">
+        <img class="Access-ny" src="site.imege/Access_naiyou.png">
+        <a href="https://www.instagram.com/sanko_med_tokyo/"><img class="Access-Instgram" src="/site.imege/Access_Instagram.png"></a>
+        <img class="Access-dc1" src="site.imege/Access_dc1.png">
+        <img class="Access-dc2" src="site.imege/Access_dc2.png">
+        <a href="https://maps.app.goo.gl/e7g7j5pSPipmRAVq6"><img class="Map-button" src="/site.imege/Map_button.png" alt="Googleマップ"></a>
+      </section>
+    </main>
+    <footer>
+      <div class="icons">
+        <div class="X">
+          <a href="https://x.com/tokyo_iryo?s=20">
+            <img src="site.imege/X_icon.png">
+          </a>
+        </div>
+        <div class="Instgram">
+          <a href="https://www.instagram.com/sanko_med_tokyo/">
+            <img src="site.imege/instgram_icon.png">
+          </a>
+        </div>
+        <div class="TikTok">
+          <a href="https://www.tiktok.com/@tokyo_m_and_s">
+            <img src="site.imege/TikTok_icon.png">
+          </a>
+        </div>
+      </div>
+    </footer>
+    <script>
+          let currentIndex = 0;
+
+          const slides = document.querySelector('.slides');
+          const dots = document.querySelectorAll('.dot');
+          const slideCount = slides.children.length;
+
+
+          
+          function updateSlide(index) {
+            currentIndex = index;
+
+            // スライド移動
+            slides.style.transform = `translateX(${-currentIndex * 100}%)`;
+
+            // ドットのactive切替
+            dots.forEach(dot => dot.classList.remove('active'));
+            dots[currentIndex].classList.add('active');
+          }
+
+          // ドットをクリックしたら、その番号へ
+          dots.forEach(dot => {
+            dot.addEventListener('click', () => {
+              const index = Number(dot.dataset.index);
+              updateSlide(index);
+            });
+
+            const images = document.querySelectorAll('.slides img');
+
+            function updateSlide(index) {
+              currentIndex = index;
+
+              slides.style.transform = `translateX(${-currentIndex * 100}%)`;
+
+              dots.forEach(dot => dot.classList.remove('active'));
+              dots[currentIndex].classList.add('active');
+
+              // 画像のactive切り替え
+              images.forEach(img => img.classList.remove('active'));
+              images[currentIndex].classList.add('active');
+            }
+            updateSlide(1);
+          });
+        </script>
+  </body>
+</html>
