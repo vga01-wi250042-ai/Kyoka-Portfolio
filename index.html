@@ -2,6 +2,7 @@
 <html lang="ja">
   <head>
     <meta charset="utf-8" />
+    <script>document.documentElement.classList.add("intro-fade");</script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#000000" />
     <meta name="description" content="山梨杏佳のポートフォリオ" />
@@ -11,8 +12,23 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
+    <link rel="stylesheet" href="photo-archive.css" />
+    <script src="photo-archive.js" defer></script>
   </head>
   <body>
+    <nav class="portfolio-nav" aria-label="ページ内ナビゲーション">
+      <button class="portfolio-nav__toggle" type="button" aria-expanded="false" aria-controls="portfolio-nav-links">
+        <span class="portfolio-nav__icon" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>MENU</span>
+      </button>
+      <div class="portfolio-nav__links" id="portfolio-nav-links" hidden>
+        <a href="#design-frame">TOP</a>
+        <a href="#about-title">ABOUT ME</a>
+        <a href="#skills-section">SKILL</a>
+        <a href="#works-title">WORKS</a>
+        <a href="#photo-archive">MY ARCHIVE</a>
+      </div>
+    </nav>
     <div class="frame-shell">
       <main class="design-frame" id="design-frame">
         <img class="body-bg body-bg--blur" src="images/Body-bg.png" alt="" />
@@ -45,7 +61,7 @@
 
         <div class="about-shadow-cover" aria-hidden="true"></div>
 
-        <section class="skills panel" aria-labelledby="skills-title">
+        <section class="skills panel" id="skills-section" aria-labelledby="skills-title">
           <img class="panel-bg" src="images/Skill-bg.png" alt="" />
           <div class="panel-border" aria-hidden="true"></div>
           <img class="heading-line heading-line--left" src="images/fontLeft-dc.png" alt="" />
@@ -140,6 +156,31 @@
           </div>
           <div class="coming-soon coming-soon--movie-one">Coming Soon</div>
           <div class="coming-soon coming-soon--movie-two">Coming Soon</div>
+        </section>
+        <section class="photo-archive" id="photo-archive" aria-labelledby="archive-title">
+          <img class="photo-archive__background" src="images/Works-bg.png" alt="" aria-hidden="true" />
+          <h2 class="photo-archive__heading" id="archive-title">
+            <img src="images/fontLeft-dc.png" alt="" />MY ARCHIVE<img src="images/fontRight-dc.png" alt="" />
+          </h2>
+          <p class="photo-archive__intro">思い出と好きなものの記録</p>
+          <div class="archive-categories" aria-label="写真のカテゴリ"></div>
+          <div class="archive-viewer" id="archive-viewer" tabindex="0" data-native-scroll aria-label="写真の表示">
+            <div class="archive-progress" aria-hidden="true"></div>
+            <div class="archive-viewer__content">
+              <figure class="archive-viewer__photo"><img alt="" /></figure>
+              <div class="archive-viewer__info">
+                <div aria-live="polite" aria-atomic="true">
+                  <img class="archive-viewer__ornament" src="images/WorksFont-dc.png" alt="" />
+                  <p class="archive-viewer__category"></p>
+                </div>
+                <div class="archive-controls">
+                  <button type="button" data-archive-prev aria-label="前の写真">‹</button>
+                  <span class="archive-controls__count"></span>
+                  <button type="button" data-archive-next aria-label="次の写真">›</button>
+                </div>
+              </div>
+            </div>
+          </div>
         </section>
       </main>
     </div>
