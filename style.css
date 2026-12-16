@@ -1358,3 +1358,32 @@ button, a {
     to { transform: translateX(130%); }
   }
 }
+
+.site-footer {
+  position: absolute;
+  z-index: 4;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  min-height: 68px;
+  display: grid;
+  place-items: center;
+  border-top: 1px solid rgba(214, 183, 230, .24);
+  color: #cbb5d7;
+  background: linear-gradient(180deg, rgba(18, 12, 25, .1), rgba(12, 8, 17, .72));
+  font-size: 12px;
+  letter-spacing: .16em;
+}
+@media (max-width: 767px) {
+  .site-footer {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    width: calc(100% + 28px);
+    min-height: 62px;
+    flex: none;
+    margin: -24px -14px 0;
+    font-size: 11px;
+  }
+}

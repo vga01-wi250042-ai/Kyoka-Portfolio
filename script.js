@@ -191,7 +191,7 @@ function getSectionScrollDirection(direction) {
 }
 
 function goToScrollSection(index) {
-  sectionScrollLockedUntil = performance.now() + 1000;
+  sectionScrollLockedUntil = performance.now() + 650;
   wheelDistance = 0;
   window.scrollTo({
     top: getSectionScrollTarget(index),

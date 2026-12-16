@@ -1,16 +1,17 @@
 (() => {
   const categories = [
-    { name: "COUNTRY", photos: [[3460, "夕暮れの富士山"], [3461, "神社の風景"]] },
-    { name: "PETS", cover: 3471, photos: [[3429, "わんちゃん"]] },
-    { name: "TRAVEL", photos: [[3463, "夜の水辺の街並み"], [3465, "トイビル・トロリーパーク"], [3464, "トイ・ストーリーの風景"], [3447, "ハリーポッターのお城"], [3454, "ハリーポッターの図書館"], [3457, "空飛ぶ車"]] },
-    { name: "FOOD", cover: 3475, photos: [[3416, "ラーメン"], [3427, "食事"]] },
-    { name: "MY HISTORY", cover: 3474, photos: [[3430, "思い出の写真"], [3432, "友達との写真"], [3442, "ハリーポッターでの写真"], [3474, "自撮り"], [3477, "友達との写真"], [3479, "自撮り"], [3484, "自撮り"]] },
+    { name: "COUNTRY", photos: [[3460, "夕暮れの富士山"], [3461, "神社の風景"], [4939799, "彼岸花の風景"], [4939797, "夕焼けの空"], [4939793, "海辺の景色"], [4939792, "海岸沿いの景色"], [4939796, "食事の写真"]] },
+    { name: "PETS", cover: 3471, photos: [[3429, "わんちゃん"], [4939786, "わんちゃん"], [4939785, "わんちゃん"], [4939788, "わんちゃん"], [4939790, "わんちゃん"], [4939794, "わんちゃん"]] },
+    { name: "TRAVEL", photos: [[3463, "夜の水辺の街並み"], [3465, "トイビル・トロリーパーク"], [3464, "トイ・ストーリーの風景"], [3447, "ハリーポッターのお城"], [3454, "ハリーポッターの図書館"], [3457, "空飛ぶ車"], [4939791, "旅行の写真"]] },
+    { name: "FOOD", cover: 3475, photos: [[3416, "ラーメン"], [3427, "食事"], [4939800, "食事"]] },
+    { name: "MY HISTORY", cover: 3474, photos: [[3430, "思い出の写真"], [3432, "友達との写真"], [3442, "ハリーポッターでの写真"], [3474, "自撮り"], [3479, "自撮り"], [3484, "自撮り"], [4923433, "着物での写真"], [4939789, "友達との写真"], [4939787, "景色と一緒に"], [4923428, "友達との写真"], ["history-video", "思い出の動画", "video"]] },
   ];
   const section = document.querySelector(".photo-archive");
   if (!section) return;
   const categoryList = section.querySelector(".archive-categories");
   const viewer = section.querySelector(".archive-viewer");
   const photo = section.querySelector(".archive-viewer__photo img");
+  const video = section.querySelector(".archive-viewer__photo video");
   const categoryLabel = section.querySelector(".archive-viewer__category");
   const progress = section.querySelector(".archive-progress");
   const count = section.querySelector(".archive-controls__count");
@@ -47,10 +48,21 @@
 
   function render() {
     const category = categories[categoryIndex];
-    const [id, label] = category.photos[photoIndex];
+    const [id, label, type] = category.photos[photoIndex];
     buttons.forEach((button, index) => button.setAttribute("aria-pressed", String(index === categoryIndex)));
-    photo.src = source(id);
-    photo.alt = label;
+    video.pause();
+    if (type === "video") {
+      photo.hidden = true;
+      video.hidden = false;
+      video.src = "videos/my-history.mp4";
+    } else {
+      video.hidden = true;
+      video.removeAttribute("src");
+      video.load();
+      photo.hidden = false;
+      photo.src = source(id);
+      photo.alt = label;
+    }
     categoryLabel.textContent = category.name;
     count.textContent = `${String(photoIndex + 1).padStart(2, "0")} / ${String(category.photos.length).padStart(2, "0")}`;
     previous.disabled = photoIndex === 0;
@@ -87,6 +99,15 @@
     shell.style.height = `${frame.offsetHeight * scale}px`;
   }
   sizeArchiveFrame();
-  window.addEventListener("resize", sizeArchiveFrame, { passive: true });
   if (typeof scrollSections !== "undefined") scrollSections.push(section);
+  window.addEventListener("resize", sizeArchiveFrame, { passive: true });
+
 })();
+
+
+
+
+
+
+
+
