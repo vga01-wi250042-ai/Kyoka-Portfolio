@@ -731,7 +731,7 @@ button, a {
   line-height: 1.25;
 }
 @media (min-width: 768px) {
-  .work-card--parfait:has(.work-details) {
+  .work-card--parfait:has(.work-details), .work-card--movie:has(.work-details) {
     grid-template-columns: 71% minmax(0, 1fr);
   }
 }
@@ -1387,3 +1387,4 @@ button, a {
     font-size: 11px;
   }
 }
+
