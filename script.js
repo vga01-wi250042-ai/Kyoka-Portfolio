@@ -1,6 +1,7 @@
 // URLを設定すると対応カードがクリック可能になります。空欄のままなら安全に無効です。
 const portfolioLinks = {
   portfolio: "",
+  koharu: "https://vga01-wi250042-ai.github.io/koharunosato/",
   cafe: "",
   parfait: "",
   profileMovie: "https://youtu.be/rMOOyBq5zFg?si=93wiwicKtDhtQK9y",
@@ -145,4 +146,5 @@ document.addEventListener("keydown", (event) => {
     navToggle.focus();
   }
 });
+
 
