@@ -631,6 +631,19 @@ button, a {
   grid-template-columns: 59% minmax(0, 1fr);
   align-items: center;
 }
+.work-card--koharu .work-card__thumb { 
+  object-fit: cover; 
+}
+.work-card--koharu .work-card__title {
+  left: 330px;
+  width: 260px;
+}
+.work-card--koharu .work-card__description {
+  left: 355px;
+  width: 300px;
+  white-space: normal;
+  line-height: 1.25;
+}
 .work-link[href] {
   cursor: pointer;
   color: inherit;
@@ -724,7 +737,7 @@ button, a {
   width: 163px;
 }
 .work-card--parfait .work-card__title {
-  left: 376px;
+  left: 360px;
   top: 51px;
   width: 125px;
 }
@@ -767,7 +780,7 @@ button, a {
   height: 171px;
 }
 .work-card--movie .work-card__title {
-  left: 363px;
+  left: 385px;
   top: 101px;
   width: 236px;
 }
@@ -1394,7 +1407,7 @@ button, a {
 
 
 
-.work-card--koharu .work-card__thumb { object-fit: cover; }
-.work-card--koharu .work-card__title { left: 374px; width: 260px; }
-.work-card--koharu .work-card__description { left: 369px; width: 300px; white-space: normal; line-height: 1.25; }
+
+
+
 
