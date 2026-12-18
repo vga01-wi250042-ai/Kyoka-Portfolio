@@ -727,6 +727,12 @@ button, a {
   font-size: 15px;
   line-height: 1.45;
 }
+.work-card--koharu .work-details p,
+.work-card--cafe .work-details p {
+  box-sizing: border-box;
+  width: calc(100% - 64px);
+  margin-left: auto;
+}
 .work-card--cafe .work-card__title {
   left: 374px;
   top: 52px;
@@ -1143,6 +1149,11 @@ button, a {
     font-size: 14px;
     line-height: 1.7;
   }
+  .work-card--koharu .work-details p,
+  .work-card--cafe .work-details p {
+    width: 100%;
+    margin-left: 0;
+  }
   .coming-soon {
     height: 118px;
     font-size: 21px;
@@ -1404,6 +1415,8 @@ button, a {
     font-size: 11px;
   }
 }
+
+
 
 
 
